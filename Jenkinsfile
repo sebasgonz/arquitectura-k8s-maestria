@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         IMAGE_NAME = 'arquitectura-k8s-maestria'
-        DOCKERHUB_USER = 'sebasgonz'
+        DOCKERHUB_USER = 'sebasgonzm'
         IMAGE_FULL_NAME = "${DOCKERHUB_USER}/${IMAGE_NAME}"
         IMAGE_TAG = "${env.BUILD_NUMBER}"
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-credentials')
